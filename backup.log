@@ -1,82 +1,35 @@
 Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
-Elapsed time:         1.3sTransferred:   	         33 B / 5.791 MiB, 0%, 0 B/s, ETA -
-Checks:                10 / 10, 100%
-Transferred:            0 / 3, 0%
-Elapsed time:         1.8s
+Elapsed time:         1.5sTransferred:   	         32 B / 32 B, 100%, 0 B/s, ETA -
+Checks:                 5 / 5, 100%
+Transferred:            0 / 2, 0%
+Elapsed time:         2.0s
 Transferring:
- *                            data/presencia.txt:100% /30, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4:  0% /5.791Mi, 0/s, -Transferred:   	  508.032 KiB / 5.791 MiB, 9%, 0 B/s, ETA -
-Checks:                43 / 43, 100%
-Transferred:            0 / 3, 0%
-Elapsed time:         2.3s
+ *                            data/presencia.txt:100% /29, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         32 B / 32 B, 100%, 0 B/s, ETA -
+Checks:                44 / 44, 100%
+Transferred:            0 / 2, 0%
+Elapsed time:         2.5s
 Transferring:
- *                            data/presencia.txt:100% /30, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4:  8% /5.791Mi, 0/s, -Transferred:   	 1020.032 KiB / 5.791 MiB, 17%, 508.028 KiB/s, ETA 9s
-Checks:                43 / 43, 100%
-Transferred:            0 / 3, 0%
-Elapsed time:         2.8s
+ *                            data/presencia.txt:100% /29, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         32 B / 32 B, 100%, 31 B/s, ETA 0s
+Checks:                44 / 44, 100%
+Transferred:            0 / 2, 0%
+Elapsed time:         3.0s
 Transferring:
- *                            data/presencia.txt:100% /30, 29/s, 0s
- *                              data/visitas.txt:100% /3, 2/s, 0s
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 17% /5.791Mi, 1019.932Ki/s, Transferred:   	 1020.032 KiB / 5.791 MiB, 17%, 508.028 KiB/s, ETA 9s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         3.3s
+ *                            data/presencia.txt:100% /29, 28/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	         32 B / 32 B, 100%, 31 B/s, ETA 0s
+Checks:                44 / 44, 100%
+Transferred:            0 / 2, 0%
+Elapsed time:         3.5s
 Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 17% /5.791Mi, 1019.932Ki/s, Transferred:   	    1.996 MiB / 5.791 MiB, 34%, 1022.015 KiB/s, ETA 3s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         3.8s
+ *                            data/presencia.txt:100% /29, 28/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	         32 B / 32 B, 100%, 15 B/s, ETA 0s
+Checks:                44 / 44, 100%
+Transferred:            1 / 2, 50%
+Elapsed time:         4.0s
 Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 34% /5.791Mi, 1021.966Ki/s, Transferred:   	    1.996 MiB / 5.791 MiB, 34%, 1022.015 KiB/s, ETA 3s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         4.3s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 34% /5.791Mi, 1021.966Ki/s, Transferred:   	    2.996 MiB / 5.791 MiB, 52%, 1022.677 KiB/s, ETA 2s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         4.8s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 51% /5.791Mi, 1022.644Ki/s, Transferred:   	    3.996 MiB / 5.791 MiB, 69%, 1022.677 KiB/s, ETA 1s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         5.3s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 69% /5.791Mi, 1022.644Ki/s, Transferred:   	    3.996 MiB / 5.791 MiB, 69%, 1023.008 KiB/s, ETA 1s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         5.8s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 69% /5.791Mi, 1022.982Ki/s, Transferred:   	    4.996 MiB / 5.791 MiB, 86%, 1023.008 KiB/s, ETA 0s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         6.3s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 86% /5.791Mi, 1022.982Ki/s, Transferred:   	    4.996 MiB / 5.791 MiB, 86%, 1023.205 KiB/s, ETA 0s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         6.8s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4: 86% /5.791Mi, 1023.188Ki/s, Transferred:   	    5.791 MiB / 5.791 MiB, 100%, 1023.205 KiB/s, ETA 0s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         7.3s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4:100% /5.791Mi, 1023.188Ki/s, Transferred:   	    5.791 MiB / 5.791 MiB, 100%, 988.299 KiB/s, ETA 0s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         7.8s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4:100% /5.791Mi, 988.282Ki/s, 0Transferred:   	    5.791 MiB / 5.791 MiB, 100%, 988.299 KiB/s, ETA 0s
-Checks:                43 / 43, 100%
-Transferred:            2 / 3, 67%
-Elapsed time:         8.3s
-Transferring:
- * videos/medicina/ayahua…fd4bfc2-1_all_1138.mp4:100% /5.791Mi, 988.282Ki/s, 0Transferred:   	    5.791 MiB / 5.791 MiB, 100%, 988.299 KiB/s, ETA 0s
-Checks:                43 / 43, 100%
-Transferred:            3 / 3, 100%
-Elapsed time:         8.4s
-Respaldo finalizado: Sun May 24 04:00:09 AM -03 2026
+ *                            data/presencia.txt:100% /29, 14/s, 0sTransferred:   	         32 B / 32 B, 100%, 15 B/s, ETA 0s
+Checks:                44 / 44, 100%
+Transferred:            2 / 2, 100%
+Elapsed time:         4.0s
+Respaldo finalizado: Sun May 31 04:00:05 AM -03 2026
