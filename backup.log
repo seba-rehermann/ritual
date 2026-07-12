@@ -1,35 +1,24 @@
 Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
-Elapsed time:         1.5sTransferred:   	         32 B / 32 B, 100%, 0 B/s, ETA -
-Checks:                 5 / 5, 100%
+Elapsed time:         1.3sTransferred:   	         30 B / 30 B, 100%, 0 B/s, ETA -
+Checks:                14 / 14, 100%
 Transferred:            0 / 2, 0%
-Elapsed time:         2.0s
+Elapsed time:         1.8s
 Transferring:
- *                            data/presencia.txt:100% /29, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         32 B / 32 B, 100%, 0 B/s, ETA -
+ *                            data/presencia.txt:100% /27, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         30 B / 30 B, 100%, 0 B/s, ETA -
 Checks:                44 / 44, 100%
 Transferred:            0 / 2, 0%
-Elapsed time:         2.5s
+Elapsed time:         2.3s
 Transferring:
- *                            data/presencia.txt:100% /29, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         32 B / 32 B, 100%, 31 B/s, ETA 0s
+ *                            data/presencia.txt:100% /27, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         30 B / 30 B, 100%, 30 B/s, ETA 0s
 Checks:                44 / 44, 100%
 Transferred:            0 / 2, 0%
-Elapsed time:         3.0s
+Elapsed time:         2.8s
 Transferring:
- *                            data/presencia.txt:100% /29, 28/s, 0s
- *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	         32 B / 32 B, 100%, 31 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            0 / 2, 0%
-Elapsed time:         3.5s
-Transferring:
- *                            data/presencia.txt:100% /29, 28/s, 0s
- *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	         32 B / 32 B, 100%, 15 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            1 / 2, 50%
-Elapsed time:         4.0s
-Transferring:
- *                            data/presencia.txt:100% /29, 14/s, 0sTransferred:   	         32 B / 32 B, 100%, 15 B/s, ETA 0s
+ *                            data/presencia.txt:100% /27, 26/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	         30 B / 30 B, 100%, 30 B/s, ETA 0s
 Checks:                44 / 44, 100%
 Transferred:            2 / 2, 100%
-Elapsed time:         4.0s
-Respaldo finalizado: Sun May 31 04:00:05 AM -03 2026
+Elapsed time:         3.2s
+Respaldo finalizado: Sun Jun 14 04:00:04 AM -03 2026
