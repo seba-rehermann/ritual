@@ -7,6 +7,10 @@ if (!isset($_SESSION['admin_logged']) || $_SESSION['admin_logged'] !== true) {
     exit;
 }
 
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    admin_require_csrf();
+}
+
 require_once __DIR__ . '/medicina_page_lib.php';
 
 $medicina_slug = $_GET['slug'] ?? 'rape';

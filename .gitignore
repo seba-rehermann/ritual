@@ -3,5 +3,9 @@ logs/**/*.log.*
 musica/
 *.mp3
 *.wav
+*.m4a
 data/
+.env
 .DS_Store
+*.bak
+*.bak*

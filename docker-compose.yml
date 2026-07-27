@@ -4,13 +4,23 @@ services:
     container_name: portal_publico
     ports:
       - "8081:80"
+    env_file:
+      - .env
+    environment:
+      SEBAJI_YOUTUBE_CANAL_URL: ${SEBAJI_YOUTUBE_CANAL_URL:-}
+      SEBAJI_ADMIN_PASSWORD_HASH: ${SEBAJI_ADMIN_PASSWORD_HASH:-}
+      SEBAJI_ADMIN_PASSWORD: ${SEBAJI_ADMIN_PASSWORD:-}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
     volumes:
       - ./publico:/var/www/html
+      - ./compartido/lib:/var/www/html/lib:ro
       - ./compartido/fotos:/var/www/html/fotos
       - ./compartido/videos:/var/www/html/videos
       - ./compartido/musica:/var/www/html/musica
       - ./compartido/data:/var/www/html/data
       - ./publico/mis_ajustes.ini:/usr/local/etc/php/conf.d/mis_ajustes.ini
+      # Solo para /panel (Gestión Búnker). Acceso restringido por panel/.htaccess (LAN/Tailscale).
       - /var/run/docker.sock:/var/run/docker.sock
       - ./logs/publico:/var/log/apache2
     restart: unless-stopped
@@ -31,8 +41,17 @@ services:
     container_name: portal_admin
     ports:
       - "8082:80"
+    env_file:
+      - .env
+    environment:
+      SEBAJI_YOUTUBE_CANAL_URL: ${SEBAJI_YOUTUBE_CANAL_URL:-}
+      SEBAJI_ADMIN_PASSWORD_HASH: ${SEBAJI_ADMIN_PASSWORD_HASH:-}
+      SEBAJI_ADMIN_PASSWORD: ${SEBAJI_ADMIN_PASSWORD:-}
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:-}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:-}
     volumes:
       - ./admin:/var/www/html
+      - ./compartido/lib:/var/www/html/lib:ro
       - ./compartido/fotos:/var/www/html/fotos
       - ./compartido/videos:/var/www/html/videos
       - ./compartido/musica:/var/www/html/musica

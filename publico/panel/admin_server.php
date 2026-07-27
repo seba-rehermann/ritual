@@ -394,19 +394,20 @@ $docker_ok = $authed ? docker_available() : false;
     <details class="acc">
       <summary>🗄 Backups dominicales</summary>
       <div>
-        <p>Los scripts de backup corren los <b>domingos</b> por crontab del usuario <code>opti</code>
-          y de <code>root</code>. Revisá con:</p>
-        <pre>crontab -l            # opti
-sudo crontab -l       # root
-ls /home/opti/scripts/backup*.sh</pre>
+        <p>Los scripts de backup corren los <b>domingos</b> por crontab del usuario <code>opti</code>.</p>
+        <pre>crontab -l
+/home/opti/proyectos/ritual/backup_github.sh   # Dom 03:00 → GitHub
+/home/opti/proyectos/ritual/backup_drive.sh    # Dom 04:00 → Google Drive</pre>
         <p><b>Destinos:</b></p>
         <ul>
-          <li><b>Google Drive</b> — carpeta <i>Respaldo Optiplex</i> (via <code>rclone</code>).</li>
-          <li><b>GitHub</b> — repo <a href="https://github.com/seba-rehermann/ritual" style="color:var(--accent)">seba-rehermann/ritual</a> para el código de Ritual.</li>
-          <li><b>Pendrive</b> — montado en <code>/srv/respaldo-pen</code> (<code>.fsa</code> de <code>fsarchiver</code>).</li>
+          <li><b>Google Drive</b> — <code>google_drive:Respaldo_Ritual_Optiplex</code> (rclone sync de <code>compartido/</code>).</li>
+          <li><b>GitHub</b> — repo <a href="https://github.com/seba-rehermann/ritual" style="color:var(--accent)">seba-rehermann/ritual</a>.</li>
         </ul>
-        <p><b>Logs:</b> se guardan en <code>/home/opti/proyectos/ritual/compartido/data/backup-*.log</code>
-          y los ves desde este panel (tarjeta Backups).</p>
+        <p><b>Logs:</b> <code>compartido/data/backup-github.log</code> y <code>backup-drive.log</code>
+          (también visibles en este panel → Backups).</p>
+        <p>Probar a mano:
+          <code>/home/opti/proyectos/ritual/backup_drive.sh</code> ·
+          <code>/home/opti/proyectos/ritual/backup_github.sh</code></p>
       </div>
     </details>
 

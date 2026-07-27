@@ -7,17 +7,19 @@
 if (!isset($_SESSION['admin_logged'])) {
     exit;
 }
+$_med_csrf = function_exists('admin_csrf_field') ? admin_csrf_field() : '';
 ?>
 
 <!-- ══════════════════════════════════════════════════════════════
      SECCIÓN 1 — TEXTOS DE LA PÁGINA
 ══════════════════════════════════════════════════════════════ -->
 <div class="editor-section-title">
-    📝 Textos de la página
+    Textos de la página
 </div>
 
 <div class="card">
     <form action="<?php echo $medicina_script; ?>" method="post">
+        <?php echo $_med_csrf; ?>
         <input type="hidden" name="<?php echo $medicina_post_field; ?>" value="1">
         <input type="hidden" name="medicina_action" value="save_texts">
 
@@ -62,6 +64,7 @@ if (!isset($_SESSION['admin_logged'])) {
 
 <div class="card">
     <form action="<?php echo $medicina_script; ?>" method="post" enctype="multipart/form-data">
+        <?php echo $_med_csrf; ?>
         <input type="hidden" name="<?php echo $medicina_post_field; ?>" value="1">
         <input type="hidden" name="medicina_action" value="add_media">
 
@@ -110,6 +113,7 @@ if (!isset($_SESSION['admin_logged'])) {
     <?php else: ?>
 
         <form action="<?php echo $medicina_script; ?>" method="post">
+            <?php echo $_med_csrf; ?>
             <input type="hidden" name="<?php echo $medicina_post_field; ?>" value="1">
             <input type="hidden" name="medicina_action" value="save_captions">
             <input type="hidden" name="move_id"   value="">
@@ -185,10 +189,11 @@ if (!isset($_SESSION['admin_logged'])) {
 
     <!-- Sync disco -->
     <form action="<?php echo $medicina_script; ?>" method="post">
+        <?php echo $_med_csrf; ?>
         <input type="hidden" name="<?php echo $medicina_post_field; ?>" value="1">
         <input type="hidden" name="medicina_action" value="sync_disk">
         <button type="submit" class="btn-sync">
-            🔄 Importar archivos nuevos del disco
+            Importar archivos nuevos del disco
         </button>
     </form>
     <p class="hint" style="text-align:center;">

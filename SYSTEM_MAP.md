@@ -7,9 +7,10 @@
 
 ## 📁 Arquitectura Ritual
 - **Path:** /home/opti/proyectos/ritual/
-- **Stack:** Docker Compose (web_publica, web_admin).
-- **Persistencia:** Archivos JSON en 'compartido/data'.
-- **Panel:** Launcher personalizado en '/panel/index.html'.
+- **Stack:** Docker Compose (web_publica, web_admin) + `compartido/lib` + `.env`
+- **Persistencia:** Archivos JSON/txt en `compartido/data`
+- **Panel búnker:** `/panel/` restringido a redes privadas; sin docker.sock en público
+- **Admin:** bcrypt + CSRF (`SEBAJI_ADMIN_PASSWORD_HASH`)
 
 ## 🎮 Servidores de Juegos
 - **Mindustry:** v157.1 (oldshensheep/mindustry-server).

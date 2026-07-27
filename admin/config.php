@@ -1,30 +1,26 @@
 <?php
+declare(strict_types=1);
+
 define('BASE_URL_PUBLIC', 'https://ritual.sebaji.org');
 define('BASE_URL_ADMIN', 'https://admin-ritual.sebaji.org');
+
 /**
- * Configuración y secretos.
- * Definir las variables de entorno en docker-compose.yml (sección environment:)
- * para no hardcodear valores reales en el código.
+ * Configuración y secretos vía entorno (.env / compose).
  *
- * Variables de entorno disponibles:
- *   SEBAJI_YOUTUBE_CANAL_URL   — URL del canal de YouTube
- *   SEBAJI_ADMIN_PASSWORD      — Contraseña del panel admin
- *   TELEGRAM_BOT_TOKEN         — Token del bot de Telegram
- *   TELEGRAM_CHAT_ID           — Chat ID para notificaciones
+ *   SEBAJI_YOUTUBE_CANAL_URL
+ *   SEBAJI_ADMIN_PASSWORD_HASH   (preferido, bcrypt)
+ *   SEBAJI_ADMIN_PASSWORD        (fallback plaintext)
+ *   TELEGRAM_BOT_TOKEN
+ *   TELEGRAM_CHAT_ID
  */
 
 $nombre_sitio = 'Sebaji';
 
 $enlace_youtube_canal = getenv('SEBAJI_YOUTUBE_CANAL_URL') ?: 'https://www.youtube.com/@sebajiyou';
 
-$password_admin = getenv('SEBAJI_ADMIN_PASSWORD') ?: 'ritual';
-
 $bot_token = getenv('TELEGRAM_BOT_TOKEN') ?: '';
 $chat_id   = getenv('TELEGRAM_CHAT_ID')   ?: '';
 
-/**
- * Notifica por Telegram. No hace nada si no hay credenciales configuradas.
- */
 function avisarTelegram(string $msg, string $token, string $id): void
 {
     if ($token === '' || $id === '') {
@@ -35,3 +31,12 @@ function avisarTelegram(string $msg, string $token, string $id): void
          . ' -d text=' . escapeshellarg($msg);
     exec($cmd . ' > /dev/null &');
 }
+
+$__ritual_lib = __DIR__ . '/lib';
+if (is_dir($__ritual_lib)) {
+    require_once $__ritual_lib . '/ritual_io.php';
+    require_once $__ritual_lib . '/home_config_lib.php';
+    require_once $__ritual_lib . '/ritual_upload.php';
+    require_once $__ritual_lib . '/admin_auth.php';
+}
+unset($__ritual_lib);
