@@ -1,72 +1,38 @@
+tee: /home/opti/proyectos/ritual/compartido/data/backup-drive.log: Permission denied
+=== 2026-08-16 04:00:01 · backup Drive ===
 Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
-Elapsed time:         1.3sTransferred:   	         42 B / 42 B, 100%, 0 B/s, ETA -
-Checks:                44 / 44, 100%
-Transferred:            0 / 2, 0%
+Elapsed time:         1.3sTransferred:   	    7.165 KiB / 7.165 KiB, 100%, 0 B/s, ETA -
+Checks:                48 / 48, 100%
+Transferred:            0 / 3, 0%
 Elapsed time:         1.8s
 Transferring:
- *                            data/presencia.txt:100% /39, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         42 B / 42 B, 100%, 0 B/s, ETA -
-Checks:                44 / 44, 100%
-Transferred:            0 / 2, 0%
+ *                           data/geo_cache.json:100% /7.137Ki, 0/s, -
+ *                            data/presencia.txt:100% /26, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	    7.165 KiB / 7.165 KiB, 100%, 0 B/s, ETA -
+Checks:                48 / 48, 100%
+Transferred:            0 / 3, 0%
 Elapsed time:         2.3s
 Transferring:
- *                            data/presencia.txt:100% /39, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	         42 B / 42 B, 100%, 42 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            2 / 2, 100%
-Elapsed time:         2.7s
-Respaldo finalizado: Sun Jul 12 04:00:03 AM -03 2026
-=== 2026-07-27 10:50:34 · backup Drive ===
-Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
-Elapsed time:         1.1sTransferred:   	        628 B / 788 B, 80%, 0 B/s, ETA -
-Checks:                44 / 44, 100%
-Transferred:            0 / 7, 0%
-Elapsed time:         1.6s
+ *                           data/geo_cache.json:100% /7.137Ki, 0/s, -
+ *                            data/presencia.txt:100% /26, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	    7.165 KiB / 7.165 KiB, 100%, 7.164 KiB/s, ETA 0s
+Checks:                48 / 48, 100%
+Transferred:            0 / 3, 0%
+Elapsed time:         2.8s
 Transferring:
- *                         data/backup-drive.log:  0% /0, 0/s, -
- *                        data/backup-github.log:  0% /0, 0/s, -
- *                         data/home_config.json:100% /547, 0/s, -
- *                            data/mensajes.json:100% /81, 0/s, -Transferred:   	        628 B / 788 B, 80%, 0 B/s, ETA -
-Checks:                44 / 44, 100%
-Transferred:            0 / 7, 0%
-Elapsed time:         2.1s
-Transferring:
- *                         data/backup-drive.log:  0% /0, 0/s, -
- *                        data/backup-github.log:  0% /0, 0/s, -
- *                         data/home_config.json:100% /547, 0/s, -
- *                            data/mensajes.json:100% /81, 0/s, -Transferred:   	        628 B / 788 B, 80%, 627 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            0 / 7, 0%
-Elapsed time:         2.6s
-Transferring:
- *                         data/backup-drive.log:  0% /0, 0/s, -
- *                        data/backup-github.log:  0% /0, 0/s, -
- *                         data/home_config.json:100% /547, 546/s, 0s
- *                            data/mensajes.json:100% /81, 80/s, 0sTransferred:   	        788 B / 788 B, 100%, 627 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            3 / 7, 43%
-Elapsed time:         3.1s
-Transferring:
- *                         data/backup-drive.log:  0% /0, 0/s, -
- *                            data/presencia.txt:100% /25, 0/s, -
- *                        data/youtube_links.txt:100% /132, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	        788 B / 788 B, 100%, 393 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            4 / 7, 57%
-Elapsed time:         3.6s
-Transferring:
- *                            data/presencia.txt:100% /25, 0/s, -
- *                        data/youtube_links.txt:100% /132, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	        788 B / 788 B, 100%, 393 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            4 / 7, 57%
-Elapsed time:         4.1s
-Transferring:
- *                            data/presencia.txt:100% /25, 24/s, 0s
- *                        data/youtube_links.txt:100% /132, 131/s, 0s
- *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	        788 B / 788 B, 100%, 262 B/s, ETA 0s
-Checks:                44 / 44, 100%
-Transferred:            7 / 7, 100%
-Elapsed time:         4.4s
+ *                           data/geo_cache.json:100% /7.137Ki, 7.136Ki/s, 0s
+ *                            data/presencia.txt:100% /26, 25/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	    7.165 KiB / 7.165 KiB, 100%, 7.164 KiB/s, ETA 0s
+Checks:                48 / 48, 100%
+Transferred:            3 / 3, 100%
+Elapsed time:         3.2s
+Sync OK → google_drive:Respaldo_Ritual_Optiplex
+=== fin ===
+00% /7.137Ki, 7.136Ki/s, 0s
+ *                            data/presencia.txt:100% /26, 25/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	    7.165 KiB / 7.165 KiB, 100%, 7.164 KiB/s, ETA 0s
+Checks:                48 / 48, 100%
+Transferred:            3 / 3, 100%
+Elapsed time:         3.2s
 Sync OK → google_drive:Respaldo_Ritual_Optiplex
 === fin ===
