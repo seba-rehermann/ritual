@@ -1,38 +1,38 @@
 tee: /home/opti/proyectos/ritual/compartido/data/backup-drive.log: Permission denied
-=== 2026-08-23 04:00:01 · backup Drive ===
+=== 2026-08-30 04:00:01 · backup Drive ===
 Transferred:   	          0 B / 0 B, -, 0 B/s, ETA -
-Elapsed time:         1.3sTransferred:   	   11.860 KiB / 11.860 KiB, 100%, 0 B/s, ETA -
+Elapsed time:         1.3sTransferred:   	   12.869 KiB / 12.869 KiB, 100%, 0 B/s, ETA -
 Checks:                49 / 49, 100%
 Transferred:            0 / 3, 0%
 Elapsed time:         1.8s
 Transferring:
- *                           data/geo_cache.json:100% /11.830Ki, 0/s, -
- *                            data/presencia.txt:100% /28, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	   11.860 KiB / 11.860 KiB, 100%, 0 B/s, ETA -
+ *                           data/geo_cache.json:100% /12.838Ki, 0/s, -
+ *                            data/presencia.txt:100% /29, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	   12.869 KiB / 12.869 KiB, 100%, 0 B/s, ETA -
 Checks:                49 / 49, 100%
 Transferred:            0 / 3, 0%
 Elapsed time:         2.3s
 Transferring:
- *                           data/geo_cache.json:100% /11.830Ki, 0/s, -
- *                            data/presencia.txt:100% /28, 0/s, -
- *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	   11.860 KiB / 11.860 KiB, 100%, 11.859 KiB/s, ETA 0s
+ *                           data/geo_cache.json:100% /12.838Ki, 0/s, -
+ *                            data/presencia.txt:100% /29, 0/s, -
+ *                              data/visitas.txt:100% /3, 0/s, -Transferred:   	   12.869 KiB / 12.869 KiB, 100%, 12.868 KiB/s, ETA 0s
 Checks:                49 / 49, 100%
 Transferred:            0 / 3, 0%
 Elapsed time:         2.8s
 Transferring:
- *                           data/geo_cache.json:100% /11.830Ki, 11.829Ki/s, 0s
- *                            data/presencia.txt:100% /28, 27/s, 0s
- *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	   11.860 KiB / 11.860 KiB, 100%, 11.859 KiB/s, ETA 0s
+ *                           data/geo_cache.json:100% /12.838Ki, 12.837Ki/s, 0s
+ *                            data/presencia.txt:100% /29, 28/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	   12.869 KiB / 12.869 KiB, 100%, 12.868 KiB/s, ETA 0s
 Checks:                49 / 49, 100%
 Transferred:            3 / 3, 100%
-Elapsed time:         2.9s
+Elapsed time:         3.0s
 Sync OK → google_drive:Respaldo_Ritual_Optiplex
 === fin ===
-00% /11.830Ki, 11.829Ki/s, 0s
- *                            data/presencia.txt:100% /28, 27/s, 0s
- *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	   11.860 KiB / 11.860 KiB, 100%, 11.859 KiB/s, ETA 0s
+00% /12.838Ki, 12.837Ki/s, 0s
+ *                            data/presencia.txt:100% /29, 28/s, 0s
+ *                              data/visitas.txt:100% /3, 2/s, 0sTransferred:   	   12.869 KiB / 12.869 KiB, 100%, 12.868 KiB/s, ETA 0s
 Checks:                49 / 49, 100%
 Transferred:            3 / 3, 100%
-Elapsed time:         2.9s
+Elapsed time:         3.0s
 Sync OK → google_drive:Respaldo_Ritual_Optiplex
 === fin ===
